@@ -1,0 +1,7 @@
+# Install torch/torchvision with the CUDA wheel command in README.md first.
+torch==2.5.1
+torchvision==0.20.1
+transformers==5.12.1
+accelerate==1.13.0
+numpy==2.2.6
+pillow==12.2.0
